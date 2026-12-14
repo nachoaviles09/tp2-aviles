@@ -1,4 +1,4 @@
-# TP2 Full-Stack — Ficha 4: Gimnasio
+# TP2 — Ficha 4: Gimnasio
 
 Aplicación web completa (**Backend en PHP 8+ con PDO/MySQL + Frontend en HTML5, CSS3 y JavaScript**) correspondiente al dominio **Ficha 4: Gimnasio** del Trabajo Práctico 2 de la carrera **Programador y Diseñador Web Profesional (IAC Paraná)**.
 
